@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "docker_laravel"
+abstract: "Docker course follow-along (10 lessons, commits 04-13): Laravel 10 + PHP 8.3-fpm + nginx + MySQL 8.3 via Docker Compose; one-shot services for composer, artisan, phpunit, npm, npx; Post/Comment CRUD (read-only), Vite+Tailwind, PHPUnit test; Apache commented out."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/docker_laravel"
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
